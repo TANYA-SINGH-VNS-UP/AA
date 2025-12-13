@@ -9,11 +9,11 @@ assistants = []
 assistantids = []
 
 GROUPS_TO_JOIN = [
-    "CertifiedDiscussion",
-    "CertifiedCoders",
-    "CertifiedCodes",
-    "CertifiedDevs",
-    "CertifiedNetwork",
+    "HEROKU_CLUB",
+    "HEROKU_CLUB",
+    "HEROKU_CLUB",
+    "HEROKU_CLUB",
+    "HEROKU_CLUB",
 ]
 
 
