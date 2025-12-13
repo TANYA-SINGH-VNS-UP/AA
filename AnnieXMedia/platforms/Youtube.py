@@ -9,8 +9,8 @@ from pyrogram.enums import MessageEntityType
 from concurrent.futures import ThreadPoolExecutor
 from youtubesearchpython.__future__ import VideosSearch, CustomSearch
 
-from AnonMusic.utils.database import is_on_off
-from AnonMusic.utils.formatters import time_to_seconds
+from AnnieXMedia.utils.database import is_on_off
+from AnnieXMedia.utils.formatters import time_to_seconds
 
 def cookie_txt_file():
     try:
